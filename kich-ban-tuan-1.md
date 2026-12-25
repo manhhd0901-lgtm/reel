@@ -21,8 +21,8 @@
 **Câu hỏi cuối:** Ông bà bạn có từng đi chuyến tàu này không?
 
 ## 28/12 – Cửa sổ máy bay
-**2 giây đầu:** "Cửa sổ vuông từng góp phần làm rơi máy bay!"
-**Lời đọc:** Những năm 1950, máy bay phản lực chở khách Comet của Anh liên tiếp gặp nạn. Người ta điều tra và phát hiện thân máy bay bị mỏi kim loại. Mỗi lần bay lên cao, thân máy bay lại phồng ra một chút. Ở những ô cửa có góc vuông, lực dồn vào góc, lâu dần làm nứt kim loại. Vì vậy cửa sổ ngày nay được bo tròn để lực trải đều hơn.
+**2 giây đầu:** "Một góc vuông từng góp phần làm rơi máy bay!"
+**Lời đọc:** Những năm 1950, máy bay phản lực chở khách Comet của Anh liên tiếp gặp nạn. Người ta điều tra và phát hiện thân máy bay bị mỏi kim loại. Mỗi lần bay lên cao, thân máy bay lại phồng ra một chút. Ở những ô gần vuông trên thân, gồm cả cửa sổ và ô gắn ăng-ten, lực dồn vào góc, lâu dần làm nứt kim loại. Vì vậy cửa sổ ngày nay được bo tròn để lực trải đều hơn.
 **Câu hỏi cuối:** Đi máy bay, bạn chọn ngồi cạnh cửa sổ hay lối đi?
 
 ## 29/12 – Dịch nhảy múa
@@ -32,12 +32,12 @@
 
 ## 30/12 – Cầu Long Biên
 **2 giây đầu:** "Cầu Long Biên từng có tên khác!"
-**Lời đọc:** Cây cầu được xây từ năm 1898 đến năm 1902, khi đó mang tên Doumer, theo tên viên Toàn quyền Đông Dương. Cầu dài gần 1,7 kilômét, bắc qua sông Hồng. Trong chiến tranh, cầu nhiều lần bị đánh bom, rồi lại được sửa. Hơn một trăm năm sau, tàu hỏa và xe máy vẫn qua lại trên cầu mỗi ngày.
+**Lời đọc:** Cây cầu được xây từ năm 1898 đến năm 1902, khi đó mang tên Doumer, theo tên viên Toàn quyền Đông Dương. Cầu dài hơn 1,6 kilômét, bắc qua sông Hồng. Trong chiến tranh, cầu nhiều lần bị đánh bom, rồi lại được sửa. Hơn một trăm năm sau, tàu hỏa và xe máy vẫn qua lại trên cầu mỗi ngày.
 **Câu hỏi cuối:** Bạn đã đi bộ trên cầu Long Biên bao giờ chưa?
 
 ## 31/12 – Ngày 1/1
 **2 giây đầu:** "Năm mới từng không bắt đầu vào ngày 1/1!"
-**Lời đọc:** Lịch La Mã xưa nhất bắt đầu năm từ tháng Ba. Đến năm 45 trước Công nguyên, lịch mới của Julius Caesar lấy ngày 1 tháng 1 làm đầu năm. Tháng Một được đặt theo tên thần Janus, vị thần có hai khuôn mặt, một nhìn về quá khứ, một nhìn về tương lai. Về sau, nhiều nơi ở châu Âu lại đón năm mới vào ngày khác, chẳng hạn 25 tháng 3. Phải rất lâu sau, ngày 1/1 mới được dùng rộng rãi trở lại.
+**Lời đọc:** Lịch La Mã xưa nhất bắt đầu năm từ tháng Ba. Đến năm 153 trước Công nguyên, người La Mã chuyển đầu năm sang ngày 1 tháng 1, ngày các quan chấp chính nhậm chức. Lịch mới của Julius Caesar, áp dụng từ năm 45 trước Công nguyên, vẫn giữ mốc này. Tháng Một được đặt theo tên thần Janus, vị thần có hai khuôn mặt, một nhìn về quá khứ, một nhìn về tương lai. Về sau, nhiều nơi ở châu Âu lại đón năm mới vào ngày khác, chẳng hạn 25 tháng 3. Phải rất lâu sau, ngày 1/1 mới được dùng rộng rãi trở lại.
 **Câu hỏi cuối:** Điều đầu tiên bạn muốn làm trong năm 2027 là gì?
 
 ## 01/01 – Phím F và J
@@ -52,4 +52,4 @@
 - Người xem góp ý sai sót: "Cảm ơn bạn, mình sẽ kiểm tra lại và đính chính nếu sai."
 - Người xem khen: "Cảm ơn bạn, mai có chuyện mới nhé!"
 
-Nên đối chiếu lại các mốc số liệu với một nguồn tin cậy trước khi đăng.
+Các mốc số liệu đã được đối chiếu qua tìm kiếm web ngày 25/12/2026.
